@@ -33,5 +33,5 @@ def create_user(user: user):
 
 @app.get("/users")
 def get_user():
-    return ("Ayush Rauniyar")
+    return ("Anubhav Jha")
 
